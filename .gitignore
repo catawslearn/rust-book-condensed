@@ -1,0 +1,7 @@
+book/
+target/
+upstream/
+task.md
+resp.txt
+REWRITE_PROGRESS.md
+check_rewrite.py
